@@ -1,0 +1,27 @@
+seed 0 start: agreement nan  select QoE -37.619  0s
+seed 0 it 100 select QoE 0.482  13s
+seed 0 it 200 select QoE 0.466  26s
+seed 0 it 300 select QoE 0.232  39s
+seed 0 it 400 select QoE 0.507  51s
+seed 0 it 500 select QoE 0.537  64s
+seed 0 it 600 select QoE 0.661  77s
+seed 0 it 700 select QoE 0.645  90s
+seed 0 it 800 select QoE 0.674  103s
+seed 0 it 900 select QoE 0.888  117s
+seed 0 it 1000 select QoE 0.891  129s
+seed 0 it 1100 select QoE 0.936  140s
+seed 0 it 1200 select QoE 0.979  152s
+seed 0 it 1300 select QoE 0.666  165s
+seed 0 it 1400 select QoE 0.920  178s
+seed 0 it 1500 select QoE 0.426  191s
+seed 0 it 1600 select QoE 0.337  205s
+seed 0 it 1700 select QoE 1.181  217s
+seed 0 it 1800 select QoE 0.937  231s
+seed 0 it 1900 select QoE 0.980  244s
+seed 0 it 2000 select QoE 0.897  257s
+seed 0 it 2100 select QoE 0.870  270s
+seed 0 it 2200 select QoE 0.735  283s
+seed 0 it 2300 select QoE 0.776  297s
+seed 0 it 2400 select QoE 0.757  309s
+seed 0 it 2500 select QoE 0.996  322s
+seed 0 selected select-set QoE 1.181 (imitation only -37.619, RobustMPC 1.130)

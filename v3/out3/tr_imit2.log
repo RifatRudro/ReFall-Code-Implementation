@@ -1,0 +1,10 @@
+seed 2 start: agreement 0.82  select QoE 1.198  28s
+seed 2 it 100 select QoE 1.055  42s
+seed 2 it 200 select QoE 1.116  54s
+seed 2 it 300 select QoE 1.108  68s
+seed 2 it 400 select QoE 1.016  82s
+seed 2 it 500 select QoE 0.894  95s
+seed 2 it 600 select QoE 0.912  107s
+seed 2 it 700 select QoE 1.017  121s
+seed 2 it 800 select QoE 1.003  133s
+seed 2 selected select-set QoE 1.198 (imitation only 1.198, RobustMPC 1.130)

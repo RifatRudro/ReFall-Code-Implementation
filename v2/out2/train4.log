@@ -1,0 +1,10 @@
+seed 4 imitation: agreement 0.83  calib QoE 2.117  24s
+seed 4 it 100 calib QoE 2.178  37s
+seed 4 it 200 calib QoE 2.154  50s
+seed 4 it 300 calib QoE 2.161  62s
+seed 4 it 400 calib QoE 2.175  74s
+seed 4 it 500 calib QoE 2.195  86s
+seed 4 it 600 calib QoE 2.164  98s
+seed 4 it 700 calib QoE 2.140  110s
+seed 4 it 800 calib QoE 2.162  123s
+seed 4 selected calib QoE 2.195 (imitation only 2.117, RobustMPC 1.984)
