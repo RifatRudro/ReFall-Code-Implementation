@@ -1,0 +1,7 @@
+label,split,windows,recordings
+5g,,102,17
+legacy,calib,6,2
+legacy,select,5,3
+legacy,test,8,3
+legacy,train,15,5
+mixed,,43,13
